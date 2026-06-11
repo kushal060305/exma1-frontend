@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>StartupX</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+body{
+    font-family:Arial,sans-serif;
+    background:#f3f3f3;
+    overflow-x:hidden;
+}
+
+.navbar{
+    background:#111;
+    padding:12px 55px;
+}
+
+.navbar-brand{
+    color:#fff !important;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.navbar-brand span{
+    color:#2f8cff;
+}
+
+.nav-link{
+    color:#fff !important;
+    margin-left:18px;
+    font-size:14px;
+}
+
+.hero{
+    height:510px;
+    color:white;
+    position:relative;
+    display:flex;
+    align-items:center;
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1200');
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-text{
+    margin-left:85px;
+}
+
+.hero h1{
+    font-size:52px;
+    line-height:60px;
+    font-weight:bold;
+}
+
+.hero p{
+    width:500px;
+    margin:15px 0;
+    font-size:15px;
+}
+
+.btn1{
+    background:#2f8cff;
+    color:white;
+    border:none;
+    padding:10px 24px;
+    border-radius:4px;
+}
+
+.arrow{
+    position:absolute;
+    top:50%;
+    font-size:28px;
+}
+
+.left{
+    left:25px;
+}
+
+.right{
+    right:25px;
+}
+
+.section{
+    padding:70px 20px;
+    text-align:center;
+    background:white;
+}
+
+.title{
+    margin-bottom:45px;
+    font-weight:bold;
+}
+
+.card1{
+    border:1px solid #e4e4e4;
+    padding:30px 18px;
+    border-radius:6px;
+    background:white;
+    height:100%;
+    transition:.3s;
+}
+
+.card1:hover{
+    transform:translateY(-4px);
+}
+
+.card1 i,
+.stats i{
+    color:#2f8cff;
+    font-size:30px;
+    margin-bottom:12px;
+}
+
+.card1 p,
+.stats p{
+    color:#666;
+    font-size:14px;
+}
+
+.stats-sec{
+    background:#eaf8fc;
+}
+
+.contact{
+    background:white;
+    padding:70px 20px;
+    text-align:center;
+}
+
+.form-control{
+    border-radius:3px;
+    font-size:14px;
+}
+
+textarea{
+    resize:none;
+}
+
+footer{
+    background:#101010;
+    color:white;
+    text-align:center;
+    padding:22px;
+}
+
+.social i{
+    width:34px;
+    height:34px;
+    line-height:34px;
+    border-radius:50%;
+    margin:4px;
+    font-size:14px;
+    background:#1877f2;
+}
+
+.social i:nth-child(2){
+    background:#1da1f2;
+}
+
+.social i:nth-child(3){
+    background:#0077b5;
+}
+
+.social i:nth-child(4){
+    background:#e1306c;
+}
+
+@media(max-width:768px){
+
+.navbar{
+    padding:10px 18px;
+}
+
+.hero{
+    height:540px;
+}
+
+.hero-text{
+    margin-left:28px;
+}
+
+.hero h1{
+    font-size:36px;
+    line-height:44px;
+}
+
+.hero p{
+    width:90%;
+}
+
+.arrow{
+    display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg">
+
+<div class="container-fluid">
+
+<a class="navbar-brand" href="#">
+Startup<span>X</span>
+</a>
+
+<button class="navbar-toggler bg-light"
+data-bs-toggle="collapse"
+data-bs-target="#nav">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse justify-content-end" id="nav">
+
+<ul class="navbar-nav">
+
+<li class="nav-item">
+<a class="nav-link" href="#">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Services</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Contact</a>
+</li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>
+Build Your Dream <br>
+Business With Us
+</h1>
+
+<p>
+We provide innovative solutions to grow your business
+and achieve success in the digital world.
+</p>
+
+<button class="btn1">
+Explore More
+</button>
+
+</div>
+
+<div class="arrow left">
+<i class="fa-solid fa-angle-left"></i>
+</div>
+
+<div class="arrow right">
+<i class="fa-solid fa-angle-right"></i>
+</div>
+
+</section>
+
+
+
+<section class="section">
+
+<div class="container">
+
+<h2 class="title">Our Services</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card1">
+
+<i class="fa-solid fa-chart-line"></i>
+
+<h4>Business Strategy</h4>
+
+<p>
+We help you plan and grow your business effectively.
+</p>
+
+</div>
+</div>
+
+
+<div class="col-md-4">
+<div class="card1">
+
+<i class="fa-solid fa-code"></i>
+
+<h4>Web Development</h4>
+
+<p>
+Modern and responsive websites for your online presence.
+</p>
+
+</div>
+</div>
+
+
+<div class="col-md-4">
+<div class="card1">
+
+<i class="fa-solid fa-bullhorn"></i>
+
+<h4>Digital Marketing</h4>
+
+<p>
+Take your brand ahead with digital marketing solutions.
+</p>
+
+</div>
+</div>
+
+</div>
+</div>
+
+</section>
+
+
+
+<section class="section stats-sec">
+
+<div class="container">
+
+<h2 class="title">Our Achievements</h2>
+
+<div class="row text-center">
+
+<div class="col-md-3 col-6 mb-4 stats">
+<i class="fa-solid fa-users"></i>
+<h3>250+</h3>
+<p>Happy Clients</p>
+</div>
+
+<div class="col-md-3 col-6 mb-4 stats">
+<i class="fa-solid fa-briefcase"></i>
+<h3>500+</h3>
+<p>Projects Completed</p>
+</div>
+
+<div class="col-md-3 col-6 mb-4 stats">
+<i class="fa-solid fa-trophy"></i>
+<h3>50+</h3>
+<p>Awards Won</p>
+</div>
+
+<div class="col-md-3 col-6 mb-4 stats">
+<i class="fa-regular fa-clock"></i>
+<h3>5+</h3>
+<p>Years Experience</p>
+</div>
+
+</div>
+</div>
+
+</section>
+
+
+
+<section class="contact">
+
+<div class="container">
+
+<h2 class="title">Contact Us</h2>
+
+<div class="row g-3 justify-content-center">
+
+<div class="col-md-3">
+<input type="text" class="form-control" placeholder="Your Name">
+</div>
+
+<div class="col-md-3">
+<input type="email" class="form-control" placeholder="Your Email">
+</div>
+
+<div class="col-md-3">
+<input type="text" class="form-control" placeholder="Phone Number">
+</div>
+
+<div class="col-md-9">
+<textarea class="form-control" rows="4"
+placeholder="Your Message"></textarea>
+</div>
+
+</div>
+</div>
+
+</section>
+
+
+
+<footer>
+
+<p>© 2024 StartupX. All Rights Reserved</p>
+
+<p style="font-size:13px;">Made using Bootstrap</p>
+
+<div class="social">
+
+<i class="fa-brands fa-facebook-f"></i>
+<i class="fa-brands fa-twitter"></i>
+<i class="fa-brands fa-linkedin-in"></i>
+<i class="fa-brands fa-instagram"></i>
+
+</div>
+
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
